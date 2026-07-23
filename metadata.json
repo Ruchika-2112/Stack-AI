@@ -1,0 +1,6 @@
+{
+  "name": "Weather Forecast & Planning",
+  "description": "City weather search with live Open-Meteo current conditions, hourly graphs, 7-day forecast, and AI smart planning recommendations.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
